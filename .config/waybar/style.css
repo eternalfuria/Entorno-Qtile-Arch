@@ -1,0 +1,94 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "FiraCode Nerd Font", sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: #f8f8f2;
+}
+
+#custom-arch {
+    color: #1793d1;
+    font-size: 12px;
+    padding: 0 8px 0 10px;
+    background-color: transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+#custom-arch:hover {
+    color: #ffffff;
+    background-color: rgba(23, 147, 209, 0.2);
+}
+
+#workspaces {
+    background-color: rgba(255, 255, 255, 0.03);
+    margin: 1px 0;
+    padding: 0 4px;
+    border-radius: 4px;
+}
+
+#workspaces button {
+    padding: 0 6px;
+    color: rgba(255, 255, 255, 0.25);
+    background-color: transparent;
+    font-size: 7px;
+    transition: all 0.15s ease-in-out;
+}
+
+#workspaces button.active {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 7px;
+}
+
+#workspaces button.urgent {
+    color: #ff5555;
+}
+
+#workspaces button:hover {
+    color: #ffffff;
+}
+
+#backlight,
+#pulseaudio,
+#bluetooth,
+#network,
+#clock,
+#custom-power {
+    background-color: transparent;
+    padding: 0 6px;
+    margin: 1px 0;
+    transition: all 0.2s ease-in-out;
+}
+
+#backlight:hover,
+#pulseaudio:hover,
+#bluetooth:hover,
+#network:hover,
+#clock:hover,
+#custom-power:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+#backlight { color: #ffb86c; }
+#pulseaudio { color: #50fa7b; }
+#bluetooth { color: #8be9fd; }
+#network { color: #bd93f9; }
+#clock { color: #ff79c6; }
+
+/* Estilos para el botón de Apagado */
+#custom-power {
+    color: #ff5555;
+    font-size: 11px;
+    padding: 0 10px 0 6px;
+    margin-right: 6px;
+}
+
+#custom-power:hover {
+    color: #ffffff;
+    background-color: rgba(255, 85, 85, 0.2);
+}
