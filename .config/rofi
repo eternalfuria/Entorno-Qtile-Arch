@@ -1,0 +1,113 @@
+mkdir -p ~/.config/rofi
+cat << 'EOF' > ~/.config/rofi/config.rasi
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    drun-display-format: "{icon} {name}";
+    location: 0;
+    hide-scrollbar: true;
+    display-drun: "   Apps ";
+    display-run: "   Run ";
+    display-window: "   Windows ";
+    sidebar-mode: true;
+}
+
+* {
+    /* Paleta Cyberpunk con transparencias (RGBA) */
+    bg-col:      #11111be0; /* Fondo oscuro semi-transparente */
+    bg-alt:      #181825a0;
+    fg-col:      #cdd6f4;
+    accent:      #f5c2e7;    /* Rosa Neón */
+    cyan:        #89dceb;    /* Cian Neón */
+    transparent: #00000000;
+
+    background-color: @transparent;
+    text-color: @fg-col;
+    font: "JetBrainsMono Nerd Font 11";
+}
+
+window {
+    height: 500px;
+    width: 700px;
+    border: 2px;
+    border-color: @accent;
+    border-radius: 16px; /* Coincide con el redondeado típico de Hyprland */
+    background-color: @bg-col;
+    padding: 20px;
+}
+
+mainbox {
+    children: [ inputbar, listview, mode-switcher ];
+    spacing: 15px;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    background-color: @bg-alt;
+    border: 1px;
+    border-color: @cyan;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+prompt {
+    background-color: @cyan;
+    text-color: #11111b;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font: "JetBrainsMono Nerd Font 11 Bold";
+}
+
+entry {
+    padding: 8px;
+    text-color: @fg-col;
+    placeholder: "Escribe para buscar...";
+    placeholder-color: #585b70;
+}
+
+listview {
+    columns: 2; /* Dos columnas para aprovechar el espacio */
+    lines: 6;
+    spacing: 8px;
+    fixed-height: true;
+}
+
+element {
+    padding: 10px;
+    border-radius: 10px;
+}
+
+element-icon {
+    size: 28px;
+    padding: 0px 10px 0px 0px;
+}
+
+element-text {
+    vertical-align: 0.5;
+}
+
+element selected {
+    background-color: @accent;
+    text-color: #11111b;
+}
+
+element-text selected {
+    text-color: #11111b;
+}
+
+mode-switcher {
+    spacing: 15px;
+}
+
+button {
+    padding: 8px;
+    background-color: @bg-alt;
+    text-color: @fg-col;
+    border-radius: 8px;
+}
+
+button selected {
+    background-color: @cyan;
+    text-color: #11111b;
+}
+EOF
